@@ -1,0 +1,13 @@
+
+
+-- Создание схемы (если не существует)
+CREATE SCHEMA IF NOT EXISTS wallet_schema;
+
+-- Создание таблицы в схеме (если не существует)
+CREATE TABLE IF NOT EXISTS wallets (
+    id UUID PRIMARY KEY,
+    balance DECIMAL(19, 2) NOT NULL
+);
+
+-- Предоставление прав (опционально)
+GRANT ALL PRIVILEGES ON TABLE wallet_schema.wallets TO your_user;

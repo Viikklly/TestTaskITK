@@ -1,0 +1,17 @@
+C:\Users\Uncle_Pit\Desktop\Vi\TestTaskITK\testTaskITK\src\main\java\com\example\testtaskitk\controller\WalletController.java
+C:\Users\Uncle_Pit\Desktop\Vi\TestTaskITK\testTaskITK\src\main\java\com\example\testtaskitk\dto\ErrorResponseDto.java
+C:\Users\Uncle_Pit\Desktop\Vi\TestTaskITK\testTaskITK\src\main\java\com\example\testtaskitk\dto\WalletDto.java
+C:\Users\Uncle_Pit\Desktop\Vi\TestTaskITK\testTaskITK\src\main\java\com\example\testtaskitk\dto\WalletRequestDto.java
+C:\Users\Uncle_Pit\Desktop\Vi\TestTaskITK\testTaskITK\src\main\java\com\example\testtaskitk\enums\OperationType.java
+C:\Users\Uncle_Pit\Desktop\Vi\TestTaskITK\testTaskITK\src\main\java\com\example\testtaskitk\exceptions\InsufficientFundsException.java
+C:\Users\Uncle_Pit\Desktop\Vi\TestTaskITK\testTaskITK\src\main\java\com\example\testtaskitk\exceptions\NegativeAmountException.java
+C:\Users\Uncle_Pit\Desktop\Vi\TestTaskITK\testTaskITK\src\main\java\com\example\testtaskitk\exceptions\NullAmountException.java
+C:\Users\Uncle_Pit\Desktop\Vi\TestTaskITK\testTaskITK\src\main\java\com\example\testtaskitk\exceptions\NullOperationType.java
+C:\Users\Uncle_Pit\Desktop\Vi\TestTaskITK\testTaskITK\src\main\java\com\example\testtaskitk\exceptions\RestControllerAdvisor.java
+C:\Users\Uncle_Pit\Desktop\Vi\TestTaskITK\testTaskITK\src\main\java\com\example\testtaskitk\exceptions\UnknownTypeOfOperation.java
+C:\Users\Uncle_Pit\Desktop\Vi\TestTaskITK\testTaskITK\src\main\java\com\example\testtaskitk\exceptions\WalletNotFoundException.java
+C:\Users\Uncle_Pit\Desktop\Vi\TestTaskITK\testTaskITK\src\main\java\com\example\testtaskitk\model\Wallet.java
+C:\Users\Uncle_Pit\Desktop\Vi\TestTaskITK\testTaskITK\src\main\java\com\example\testtaskitk\repository\WalletRepository.java
+C:\Users\Uncle_Pit\Desktop\Vi\TestTaskITK\testTaskITK\src\main\java\com\example\testtaskitk\service\WalletService.java
+C:\Users\Uncle_Pit\Desktop\Vi\TestTaskITK\testTaskITK\src\main\java\com\example\testtaskitk\service\WalletServiceImpl.java
+C:\Users\Uncle_Pit\Desktop\Vi\TestTaskITK\testTaskITK\src\main\java\com\example\testtaskitk\TestTaskItkApplication.java

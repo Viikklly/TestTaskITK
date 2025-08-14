@@ -1,0 +1,47 @@
+
+services:
+  wallet:
+    build: .
+    container_name: wallet_app
+    restart: unless-stopped
+    ports:
+      - '8083:8083' # Порт Spring Boot приложения
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/${DB_NAME}
+      SPRING_DATASOURCE_USERNAME: ${DB_USER}
+      SPRING_DATASOURCE_PASSWORD: ${DB_PASSWORD}
+      SPRING_PROFILES_ACTIVE: docker
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - wallet_network
+
+  postgres:
+    image: postgres:15-alpine
+    container_name: wallet_postgres
+    restart: unless-stopped
+    ports:
+      - '5432:5432'
+    environment:
+      POSTGRES_USER: ${DB_USER}
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: ${DB_NAME}
+      POSTGRES_HOST_AUTH_METHOD: trust
+    command: postgres -c listen_addresses='*'
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${DB_USER}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    networks:
+      - wallet_network
+
+volumes:
+  postgres_data:
+
+networks:
+  wallet_network:
+    driver: bridge
